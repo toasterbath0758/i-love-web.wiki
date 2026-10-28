@@ -21,14 +21,14 @@
 21. Ik kan formulieren bouwen met goede validatie, client-side en server-side. 3
 22. Ik weet wanneer wel én wanneer niet ARIA toe te passen. 2
 23. Ik ken de Core Web Vitals en kan ze meten (bijv. met Lighthouse). 2
-24. Ik begrijp het verschil tussen server side rendering en client side rendering.
+24. Ik begrijp het verschil tussen server side rendering en client side rendering. 3
 
-25. Ik ontwerp bewust met UI states (loading, error, empty, success) in gedachten.
-26. Ik voeg bewust "UI delight" toe (kleine consistente details die de gebruikerservaring leuker maken).
-27. Ik kan mijn code laten voldoen aan vastgestelde code conventies en git flow, zoals die van FDND Agency.
-28. Ik kan git op de terminal gebruiken.
-29. Ik kan issues en pull requests gebruiken volgens een vastgestelde workflow (feature branches, reviews).
-30. Ik kan meewerken in een Scrum/Agile werkwijze (planning poker, MoSCoW, refinement, sprintplanning, retrospectives).
-31. Ik kan de voortgang van een project inzichtelijk maken (bijv. met een burndown/burnup chart en projectboard).
-32. Ik kan een project professioneel opleveren, inclusief documentatie voor overdracht (quality assurance/handover).
-33. Ik kan een project live zetten via een hostingdienst (zoals Netlify) en begrijp de basis van DNS.
+25. Ik ontwerp bewust met UI states (loading, error, empty, success) in gedachten. 2
+26. Ik voeg bewust "UI delight" toe (kleine consistente details die de gebruikerservaring leuker maken). 3
+27. Ik kan mijn code laten voldoen aan vastgestelde code conventies en git flow, zoals die van FDND Agency. 3
+28. Ik kan git op de terminal gebruiken. 2
+29. Ik kan issues en pull requests gebruiken volgens een vastgestelde workflow (feature branches, reviews). 3
+30. Ik kan meewerken in een Scrum/Agile werkwijze (planning poker, MoSCoW, refinement, sprintplanning, retrospectives). 3
+31. Ik kan de voortgang van een project inzichtelijk maken (bijv. met een burndown/burnup chart en projectboard). 3
+32. Ik kan een project professioneel opleveren, inclusief documentatie voor overdracht (quality assurance/handover). 3
+33. Ik kan een project live zetten via een hostingdienst (zoals Netlify) en begrijp de basis van DNS. 3
